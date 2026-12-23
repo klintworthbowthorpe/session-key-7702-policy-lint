@@ -1,0 +1,7 @@
+{
+  "chainId": 0,
+  "validAfter": 1800000000,
+  "validUntil": 1809999999,
+  "spend": {"token":"*","maxTotalRaw":"unlimited"},
+  "calls": [{"target":"*","selectors":["*"]}]
+}
